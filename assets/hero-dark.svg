@@ -108,7 +108,7 @@
 
     <!-- Tiny repo counter chip -->
     <rect x="-44.5" y="84" width="89.0" height="22" rx="11" fill="#162032" stroke="#26354D" stroke-width="1"/>
-    <text x="0" y="99" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#94A3B8">2 LIVE REPOS</text>
+    <text x="0" y="99" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#94A3B8">3 LIVE REPOS</text>
   </g>
   </g>
 

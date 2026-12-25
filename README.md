@@ -37,6 +37,9 @@
   &nbsp;
   <a href="https://github.com/shanushekhawat7773-blip/CareerLens-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/careerlens-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/careerlens-ai-light.svg" /><img alt="CareerLens-AI — Multi-agent career intelligence platform built with LangGraph, FastAPI, ChromaDB, and Streamlit. Scores resume-to-JD fit in Python with quoted evidence, blocks hallucinations &amp; prompt injections, generates a 4-week plan and 10 interview questions, and requires human approval before saving edits. Local Ollama default, swappable via .env." src="./assets/cards/careerlens-ai-dark.svg" width="49%" /></picture></a>
 </p>
+<p align="center">
+  <a href="https://github.com/shanushekhawat7773-blip/FixBot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fixbot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/fixbot-light.svg" /><img alt="FixBot — Zero-cost, safety-first Python agent that fixes failing tests with small reviewable diffs. Supports Groq, Gemini, OpenRouter free models &amp; local Ollama with AST localization, SQLite caching, Docker sandboxing, hard privacy &amp; test-integrity guards, checkpoints/resume, and honest dev/unseen benchmarks. Never auto-merges or pushes." src="./assets/cards/fixbot-dark.svg" width="49%" /></picture></a>
+</p>
 
 <br />
 
@@ -46,6 +49,7 @@
 | :--- | :---: | :--- | :---: | :---: |
 | [**Vellum**](https://github.com/shanushekhawat7773-blip/Vellum) `FEATURED` | `Python` | Grounded PDF RAG workspace with page-highlighted citations, Ollama/Gemini switching, tenant auth, and BM25/RRF/rerank evals. | — | Dec 2026 |
 | [**CareerLens-AI**](https://github.com/shanushekhawat7773-blip/CareerLens-AI) `FEATURED` | `Python` | LangGraph career agent with deterministic Python scoring, quoted evidence, injection guards, 4-week plans, and human approval. | — | Dec 2026 |
+| [**FixBot**](https://github.com/shanushekhawat7773-blip/FixBot) `NEW` | `Python` | Zero-cost, safety-first Python agent that fixes failing tests with small reviewable diffs. Supports Groq, Gemini, OpenRouter free mo… | — | Dec 2026 |
 
 <br />
 

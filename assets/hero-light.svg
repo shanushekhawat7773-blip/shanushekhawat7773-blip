@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img" aria-label="Arun Singh — GitHub Profile Banner">
+  <defs>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="959" height="273" rx="18"/>
+    </clipPath>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.88); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pulse-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 2.6s ease-in-out infinite;
+      }
+      .orbit {
+        transform-origin: 0px 0px;
+        animation: spinSlow 24s linear infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-dot, .orbit { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="960" height="274" fill="#F8FAFC"/>
+    <rect width="960" height="274" fill="url(#dotGrid)"/>
+    <rect width="960" height="274" fill="url(#glowLeft)"/>
+    <rect width="960" height="274" fill="url(#glowRight)"/>
+    <!-- Top signature gradient hairline -->
+    <rect x="0" y="0" width="960" height="3.5" fill="url(#accentGrad)"/>
+
+    <!-- Status pill -->
+    <rect x="48" y="34" width="328" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="64" cy="47" r="3.8" fill="#059669" class="pulse-dot"/>
+    <text x="76" y="50.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" letter-spacing="0.4" fill="#047857">OPEN TO AI/ML &amp; SWE INTERNSHIPS · JAIPUR, INDIA</text>
+
+    <!-- Display Name -->
+    <text x="48" y="118" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.6" fill="#0F172A">Arun Singh</text>
+
+    <!-- Tagline -->
+    <text x="48" y="158" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#475569">AI/ML Student @ IIT Jodhpur building grounded RAG systems,</text><text x="48" y="182" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#475569">multi-agent LangGraph workflows &amp; evaluation-first backends.</text>
+
+    <!-- Credentials -->
+    <rect x="48.0" y="208" width="147.6" height="27" rx="13.5" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="121.8" y="225.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#334155">Google Cloud Innovator</text><rect x="203.6" y="208" width="113.6" height="27" rx="13.5" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="260.4" y="225.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#334155">NVIDIA Community</text><rect x="325.2" y="208" width="118.0" height="27" rx="13.5" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="384.2" y="225.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#334155">Google Developer</text><rect x="451.2" y="208" width="153.9" height="27" rx="13.5" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="528.2" y="225.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#334155">Maps Platform Innovator</text>
+
+    <!-- Minimal neural network mark -->
+    
+  <g transform="translate(806, 136)">
+    <circle cx="0" cy="0" r="104" fill="none" stroke="#CBD5E1" stroke-width="1" opacity="0.45"/>
+    <circle cx="0" cy="0" r="74" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 6" opacity="0.65"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#0284C7" stroke-width="1" opacity="0.35"/>
+
+    <!-- Connections -->
+    <g stroke="#4F46E5" stroke-width="1.2" opacity="0.45">
+      <line x1="-62" y1="-44" x2="0" y2="0"/>
+      <line x1="68" y1="-34" x2="0" y2="0"/>
+      <line x1="50" y1="62" x2="0" y2="0"/>
+      <line x1="-54" y1="54" x2="0" y2="0"/>
+      <line x1="-62" y1="-44" x2="10" y2="-74"/>
+      <line x1="10" y1="-74" x2="68" y2="-34"/>
+      <line x1="68" y1="-34" x2="88" y2="26"/>
+      <line x1="88" y1="26" x2="50" y2="62"/>
+      <line x1="50" y1="62" x2="-54" y2="54"/>
+      <line x1="-54" y1="54" x2="-82" y2="6"/>
+      <line x1="-82" y1="6" x2="-62" y2="-44"/>
+    </g>
+
+    <!-- Orbital rotating ring accent -->
+    <g class="orbit">
+      <circle cx="74" cy="0" r="4" fill="#0284C7"/>
+      <circle cx="-74" cy="0" r="3" fill="#4F46E5"/>
+    </g>
+
+    <!-- Nodes -->
+    <circle cx="-62" cy="-44" r="5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <circle cx="10" cy="-74" r="4" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+    <circle cx="68" cy="-34" r="5.5" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <circle cx="88" cy="26" r="3.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
+    <circle cx="50" cy="62" r="5" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="-54" cy="54" r="4.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+    <circle cx="-82" cy="6" r="3.5" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+
+    <!-- Core badge -->
+    <circle cx="0" cy="0" r="21" fill="#F1F5F9" stroke="url(#accentGrad)" stroke-width="2"/>
+    <text x="0" y="5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">AI</text>
+
+    <!-- Tiny repo counter chip -->
+    <rect x="-44.5" y="84" width="89.0" height="22" rx="11" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="0" y="99" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#475569">2 LIVE REPOS</text>
+  </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="273" rx="18" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

@@ -1,0 +1,88 @@
+{
+  "username": "shanushekhawat7773-blip",
+  "display_name": "Arun Singh",
+  "status_pill": "OPEN TO AI/ML & SWE INTERNSHIPS · JAIPUR, INDIA",
+  "tagline_lines": [
+    "AI/ML Student @ IIT Jodhpur building grounded RAG systems,",
+    "multi-agent LangGraph workflows & evaluation-first backends."
+  ],
+  "summary": "AI/ML student at **IIT Jodhpur** focused on **evidence-backed RAG pipelines**, **multi-agent orchestration**, and **production-minded Python backends**. I prioritize deterministic evaluation, prompt-injection defense, and exact source citations over toy demos.",
+  "credentials": [
+    "Google Cloud Innovator",
+    "NVIDIA Community",
+    "Google Developer",
+    "Maps Platform Innovator"
+  ],
+  "contact": {
+    "email": "shanushekhawat7773@gmail.com",
+    "linkedin": "",
+    "portfolio": "",
+    "resume": "",
+    "x": ""
+  },
+  "featured_repos": [
+    "Vellum",
+    "CareerLens-AI"
+  ],
+  "exclude_repos": [
+    "shanushekhawat7773-blip"
+  ],
+  "include_forks": false,
+  "max_project_cards": 12,
+  "repo_overrides": {
+    "Vellum": {
+      "category": "RAG & IR Evaluation",
+      "description": "Grounded PDF RAG workspace with page-highlighted citations, Ollama/Gemini switching, tenant auth, and BM25/RRF/rerank evals."
+    },
+    "CareerLens-AI": {
+      "category": "Multi-Agent Systems",
+      "description": "LangGraph career agent with deterministic Python scoring, quoted evidence, injection guards, 4-week plans, and human approval."
+    }
+  },
+  "tech_stack": [
+    {
+      "group": "AI, RAG & Agents",
+      "items": [
+        { "label": "Python", "color": "3776AB", "logo": "python" },
+        { "label": "LangGraph", "color": "1C3C3C", "logo": "langchain" },
+        { "label": "ChromaDB", "color": "D97706", "logo": "" },
+        { "label": "BM25 & RRF", "color": "4F46E5", "logo": "" },
+        { "label": "Ollama", "color": "1F2937", "logo": "ollama" },
+        { "label": "Gemini API", "color": "4285F4", "logo": "googlegemini" }
+      ]
+    },
+    {
+      "group": "Backend & Security",
+      "items": [
+        { "label": "FastAPI", "color": "009688", "logo": "fastapi" },
+        { "label": "Pydantic v2", "color": "E92063", "logo": "pydantic" },
+        { "label": "SQLite WAL", "color": "003B57", "logo": "sqlite" },
+        { "label": "SSE Streaming", "color": "0284C7", "logo": "" },
+        { "label": "Argon2id Auth", "color": "334155", "logo": "" },
+        { "label": "Pytest", "color": "0A9EDC", "logo": "pytest" }
+      ]
+    },
+    {
+      "group": "Frontend & UI",
+      "items": [
+        { "label": "React", "color": "087EA4", "logo": "react" },
+        { "label": "TypeScript", "color": "3178C6", "logo": "typescript" },
+        { "label": "Vite", "color": "646CFF", "logo": "vite" },
+        { "label": "Tailwind CSS", "color": "06B6D4", "logo": "tailwindcss" },
+        { "label": "Recharts", "color": "22B5BF", "logo": "" },
+        { "label": "Streamlit", "color": "FF4B4B", "logo": "streamlit" }
+      ]
+    },
+    {
+      "group": "Cloud & Tooling",
+      "items": [
+        { "label": "Docker", "color": "2496ED", "logo": "docker" },
+        { "label": "GitHub Actions", "color": "2088FF", "logo": "githubactions" },
+        { "label": "Google Cloud", "color": "4285F4", "logo": "googlecloud" },
+        { "label": "Google Maps Platform", "color": "34A853", "logo": "googlemaps" },
+        { "label": "Git", "color": "F05032", "logo": "git" }
+      ]
+    }
+  ],
+  "footer_note": "Every project card, stat, and language bar syncs automatically from the GitHub API."
+}
